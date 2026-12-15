@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" data-ar="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Six interactive lessons on arrays in Java, bilingual English and Arabic, with real Java running in the browser.">
+<title>Arrays in Java · interactive lessons</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+</head>
+<body data-page="index.html">
+<div class="readbar" id="readbar" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" type="button" aria-label="Contents" aria-expanded="false" aria-controls="sidebar">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+  </button>
+  <a class="brand" href="index.html">
+    <span class="brand-logo" aria-hidden="true">[ ]</span>
+    <span class="brand-text"><span class="brand-course">Java</span>
+      <span class="brand-sub"><span class="en">Arrays</span><span class="ar" lang="ar" dir="rtl">المصفوفات</span></span></span>
+  </a>
+  <button class="lang" id="langBtn" type="button" aria-pressed="true" title="Show or hide Arabic">
+    <span class="lang-track" aria-hidden="true"><span class="lang-knob"></span></span>
+    <span class="lang-label"><span class="en">Arabic</span><span class="ar" lang="ar" dir="rtl">عربي</span></span>
+  </button>
+</header>
+<div class="scrim" id="scrim" hidden></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar"><nav class="nav" aria-label="Contents"><ul class="nav-list"><li><a class="nav-item is-current" href="index.html"><span class="nav-t"><span class="en" lang="en">Home</span><span class="ar" lang="ar" dir="rtl"><span class="nav-ar">الرئيسية</span></span></span></a></li></ul><p class="nav-group"><span class="en" lang="en">Lessons</span><span class="ar" lang="ar" dir="rtl">الدروس</span></p><ul class="nav-list"><li><a class="nav-item" href="a01-basics.html"><span class="nav-n">01</span><span class="nav-t"><span class="en" lang="en">What an Array Is</span><span class="ar" lang="ar" dir="rtl"><span class="nav-ar">ما هي المصفوفة</span></span></span></a></li><li><a class="nav-item" href="a02-index.html"><span class="nav-n">02</span><span class="nav-t"><span class="en" lang="en">Indexing and Loops</span><span class="ar" lang="ar" dir="rtl"><span class="nav-ar">الفهرسة والتكرار</span></span></span></a></li><li><a class="nav-item" href="a03-algorithms.html"><span class="nav-n">03</span><span class="nav-t"><span class="en" lang="en">Working with Data</span><span class="ar" lang="ar" dir="rtl"><span class="nav-ar">العمليات على العناصر</span></span></span></a></li><li><a class="nav-item" href="a04-methods.html"><span class="nav-n">04</span><span class="nav-t"><span class="en" lang="en">Arrays and Methods</span><span class="ar" lang="ar" dir="rtl"><span class="nav-ar">المصفوفات والدوال</span></span></span></a></li><li><a class="nav-item" href="a05-sorting.html"><span class="nav-n">05</span><span class="nav-t"><span class="en" lang="en">Sorting and Searching</span><span class="ar" lang="ar" dir="rtl"><span class="nav-ar">الترتيب والبحث</span></span></span></a></li><li><a class="nav-item" href="a06-twod.html"><span class="nav-n">06</span><span class="nav-t"><span class="en" lang="en">2D Arrays and ArrayList</span><span class="ar" lang="ar" dir="rtl"><span class="nav-ar">المصفوفات ثنائية الأبعاد</span></span></span></a></li></ul><p class="nav-group"><span class="en" lang="en">Reference</span><span class="ar" lang="ar" dir="rtl">المرجع</span></p><ul class="nav-list"><li><a class="nav-item" href="reference.html"><span class="nav-t"><span class="en" lang="en">Quick Reference</span><span class="ar" lang="ar" dir="rtl"><span class="nav-ar">المرجع السريع</span></span></span></a></li></ul></nav><div class="side-foot"><span class="en" lang="en">Every code panel runs real Java in the browser.</span><span class="ar" lang="ar" dir="rtl">كل لوحة كود تشغّل جافا حقيقية في المتصفح.</span></div></aside>
+<main class="main" id="main">
+
+<div class="home">
+<header class="hero">
+  <p class="hero-badge"><span class="en">Interactive &middot; Arabic and English</span><span class="ar" lang="ar" dir="rtl">تفاعلي &middot; عربي وإنجليزي</span></p>
+  <h1 class="hero-title"><span class="en">Arrays in Java</span><span class="ar hero-title-ar" lang="ar" dir="rtl">المصفوفات في جافا</span></h1>
+  <p class="hero-lede"><span class="en">Six short lessons that take you from an empty array to a sorted one. Every code panel runs real Java 17 in the browser, and every output printed on these pages came from an actual run of that exact code.</span>
+  <span class="ar hero-lede-ar" lang="ar" dir="rtl">ستة دروس قصيرة تأخذك من مصفوفة فارغة إلى مصفوفة مرتبة. كل لوحة كود تشغّل جافا 17 حقيقية في المتصفح، وكل ناتج مطبوع في هذه الصفحات جاء من تشغيل فعلي لنفس الكود.</span></p>
+  <div class="hero-actions">
+    <a class="btn primary" href="a01-basics.html"><span class="en">Start with lesson 01</span><span class="ar" lang="ar" dir="rtl">ابدأ بالدرس 01</span></a>
+    <a class="btn" href="reference.html"><span class="en">Quick reference</span><span class="ar" lang="ar" dir="rtl">المرجع السريع</span></a>
+  </div>
+  <p class="hero-run"><span class="en">The Run button sends the code to a shared Java 17 compiler and prints what it returns: nothing to install, nothing to sign up for. If the service is busy, the panel says so and you can copy the code into your own IDE.</span>
+  <span class="ar" lang="ar" dir="rtl">زر التشغيل يرسل الكود إلى مترجم جافا 17 مشترك ويطبع ما يرجعه: دون تثبيت ودون تسجيل. وإذا كانت الخدمة مشغولة، فاللوحة تذكر ذلك، ويمكنك نسخ الكود وتشغيله في برنامجك.</span></p>
+</header>
+
+<section class="block">
+  <h2 class="block-h"><span class="en">What is inside</span><span class="ar" lang="ar" dir="rtl">ماذا بالداخل</span></h2>
+  <div class="cards">
+    <a class="card" href="a01-basics.html">
+      <span class="card-k"><span class="en">Lessons 01 to 06</span><span class="ar" lang="ar" dir="rtl">الدروس 01 إلى 06</span></span>
+      <span class="card-t"><span class="en">From creating an array to sorting one</span><span class="ar" lang="ar" dir="rtl">من إنشاء المصفوفة إلى ترتيبها</span></span>
+      <span class="card-go"><span class="en">Open lesson 01</span><span class="ar" lang="ar" dir="rtl">افتح الدرس 01</span><span class="arrow">→</span></span>
+    </a>
+    <a class="card" href="reference.html">
+      <span class="card-k"><span class="en">Reference</span><span class="ar" lang="ar" dir="rtl">المرجع</span></span>
+      <span class="card-t"><span class="en">Syntax, error messages, and exam-style questions</span><span class="ar" lang="ar" dir="rtl">الصيغة، رسائل الأخطاء، وأسئلة امتحانية</span></span>
+      <span class="card-go"><span class="en">Open the reference</span><span class="ar" lang="ar" dir="rtl">افتح المرجع</span><span class="arrow">→</span></span>
+    </a>
+    <a class="card" href="a05-sorting.html">
+      <span class="card-k"><span class="en">Figures you can drive</span><span class="ar" lang="ar" dir="rtl">رسوم تتحرك بيدك</span></span>
+      <span class="card-t"><span class="en">Step through an array, a loop, and a sort</span><span class="ar" lang="ar" dir="rtl">تابع خطوة بخطوة مصفوفة وحلقة وعملية ترتيب</span></span>
+      <span class="card-go"><span class="en">See the sort</span><span class="ar" lang="ar" dir="rtl">شاهد الترتيب</span><span class="arrow">→</span></span>
+    </a>
+  </div>
+</section>
+
+<section class="block">
+  <h2 class="block-h"><span class="en">Lessons</span><span class="ar" lang="ar" dir="rtl">الدروس</span></h2>
+  <div class="labcards">
+    <a class="labcard" href="a01-basics.html"><span class="labcard-n">01</span><span class="labcard-main">
+      <span class="labcard-t"><span class="en">What an Array Is</span><span class="ar card-ar" lang="ar" dir="rtl">ما هي المصفوفة</span></span>
+      <span class="labcard-chips"><span class="chip"><span class="en">declare, create, defaults, length</span><span class="ar" lang="ar" dir="rtl">الإعلان، الإنشاء، القيم الافتراضية، الطول</span></span></span>
+    </span></a>
+    <a class="labcard" href="a02-index.html"><span class="labcard-n">02</span><span class="labcard-main">
+      <span class="labcard-t"><span class="en">Indexing and Loops</span><span class="ar card-ar" lang="ar" dir="rtl">الفهرسة والتكرار</span></span>
+      <span class="labcard-chips"><span class="chip"><span class="en">0-based index, bounds, for, for-each</span><span class="ar" lang="ar" dir="rtl">الفهرس من صفر، الحدود، for، for-each</span></span></span>
+    </span></a>
+    <a class="labcard" href="a03-algorithms.html"><span class="labcard-n">03</span><span class="labcard-main">
+      <span class="labcard-t"><span class="en">Working with Data</span><span class="ar card-ar" lang="ar" dir="rtl">العمليات على العناصر</span></span>
+      <span class="labcard-chips"><span class="chip"><span class="en">sum, average, max, count, search</span><span class="ar" lang="ar" dir="rtl">المجموع، المتوسط، الأكبر، العدّ، البحث</span></span></span>
+    </span></a>
+    <a class="labcard" href="a04-methods.html"><span class="labcard-n">04</span><span class="labcard-main">
+      <span class="labcard-t"><span class="en">Arrays and Methods</span><span class="ar card-ar" lang="ar" dir="rtl">المصفوفات والدوال</span></span>
+      <span class="labcard-chips"><span class="chip"><span class="en">passing, returning, copying, aliasing</span><span class="ar" lang="ar" dir="rtl">التمرير، الإرجاع، النسخ، التشارك</span></span></span>
+    </span></a>
+    <a class="labcard" href="a05-sorting.html"><span class="labcard-n">05</span><span class="labcard-main">
+      <span class="labcard-t"><span class="en">Sorting and Searching</span><span class="ar card-ar" lang="ar" dir="rtl">الترتيب والبحث</span></span>
+      <span class="labcard-chips"><span class="chip"><span class="en">bubble, selection, Arrays.sort, binarySearch</span><span class="ar" lang="ar" dir="rtl">الفقاعة، الاختيار، Arrays.sort، binarySearch</span></span></span>
+    </span></a>
+    <a class="labcard" href="a06-twod.html"><span class="labcard-n">06</span><span class="labcard-main">
+      <span class="labcard-t"><span class="en">2D Arrays and ArrayList</span><span class="ar card-ar" lang="ar" dir="rtl">المصفوفات ثنائية الأبعاد وArrayList</span></span>
+      <span class="labcard-chips"><span class="chip"><span class="en">rows, columns, ragged, growable lists</span><span class="ar" lang="ar" dir="rtl">الصفوف، الأعمدة، المصفوفات غير المنتظمة، القوائم المتغيرة الحجم</span></span></span>
+    </span></a>
+  </div>
+</section>
+
+<section class="block">
+  <h2 class="block-h"><span class="en">How to use a lesson</span><span class="ar" lang="ar" dir="rtl">كيف تستخدم الدرس</span></h2>
+  <ul class="bullets"><li><div class="bi-item"><span class="en" lang="en">Each section opens and closes when you tap its title, so you can read one idea at a time.</span><span class="ar" lang="ar" dir="rtl">كل قسم يفتح ويغلق عند الضغط على عنوانه، فتقرأ فكرة واحدة في كل مرة.</span></div></li><li><div class="bi-item"><span class="en" lang="en">Steps stay folded until you press Reveal next step. Try the step yourself before you open the next one.</span><span class="ar" lang="ar" dir="rtl">الخطوات مطوية حتى تضغط أظهر الخطوة التالية. جرّب الخطوة بنفسك قبل أن تفتح التالية.</span></div></li><li><div class="bi-item"><span class="en" lang="en">Every code panel has Run, Edit, and Copy. Edit turns the code into a text box, and Run executes what is in it.</span><span class="ar" lang="ar" dir="rtl">كل لوحة كود فيها شغّل وعدّل وانسخ. زر عدّل يحوّل الكود إلى صندوق نص، وزر شغّل ينفّذ ما بداخله.</span></div></li><li><div class="bi-item"><span class="en" lang="en">Under each code panel sits the output of the real run. Your own run appears above it, so you can compare line by line.</span><span class="ar" lang="ar" dir="rtl">أسفل كل لوحة كود يوجد ناتج التشغيل الفعلي. ناتج تشغيلك يظهر فوقه، فتقارن سطرًا بسطر.</span></div></li><li><div class="bi-item"><span class="en" lang="en">Figures with buttons are not pictures. Press Step and watch the array, the loop counter, or the sort change.</span><span class="ar" lang="ar" dir="rtl">الرسوم التي فيها أزرار ليست صورًا. اضغط خطوة وراقب المصفوفة أو عدّاد الحلقة أو الترتيب وهو يتغير.</span></div></li><li><div class="bi-item"><span class="en" lang="en">The toggle in the top bar shows or hides Arabic. English and Arabic say the same thing.</span><span class="ar" lang="ar" dir="rtl">الزر في الشريط العلوي يظهر أو يخفي العربية. الإنجليزي والعربي يقولان الشيء نفسه.</span></div></li></ul>
+</section>
+
+<section class="block">
+  <h2 class="block-h"><span class="en">What you need before lesson 01</span><span class="ar" lang="ar" dir="rtl">ما تحتاجه قبل الدرس 01</span></h2>
+  <ul class="bullets"><li><div class="bi-item"><span class="en" lang="en">Variables and the eight primitive types: <code class="ic">int</code>, <code class="ic">double</code>, <code class="ic">boolean</code>, <code class="ic">char</code>.</span><span class="ar" lang="ar" dir="rtl">المتغيرات وأنواع البيانات الأولية الثمانية مثل <code class="ic">int</code> و<code class="ic">double</code> و<code class="ic">boolean</code> و<code class="ic">char</code>.</span></div></li><li><div class="bi-item"><span class="en" lang="en">A loop: <code class="ic">for</code> and <code class="ic">while</code>, and what a loop counter does.</span><span class="ar" lang="ar" dir="rtl">الحلقات: <code class="ic">for</code> و<code class="ic">while</code>، وما يفعله عدّاد الحلقة.</span></div></li><li><div class="bi-item"><span class="en" lang="en">An <code class="ic">if</code> statement and the comparison operators <code class="ic">&lt;</code>, <code class="ic">&gt;</code>, <code class="ic">==</code>.</span><span class="ar" lang="ar" dir="rtl">جملة <code class="ic">if</code> ومعاملات المقارنة <code class="ic">&lt;</code> و<code class="ic">&gt;</code> و<code class="ic">==</code>.</span></div></li><li><div class="bi-item"><span class="en" lang="en">A method: how to write one with parameters and a return type.</span><span class="ar" lang="ar" dir="rtl">الدوال: كيف تكتب دالة بمعاملات ونوع إرجاع.</span></div></li></ul>
+  <p class="lead-note"><span class="en">If any of those feels shaky, the first lesson still works: it explains each line as it appears.</span><span class="ar" lang="ar" dir="rtl">إذا كان أي من هذه غير ثابت عندك، فالدرس الأول يبقى مفهومًا: فهو يشرح كل سطر عند ظهوره.</span></p>
+</section>
+</div>
+
+</main>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>
